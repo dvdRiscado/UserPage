@@ -1,3 +1,9 @@
+:root {
+  --cor-principal: #000;
+  --cor-secundario: #000;
+}
+
+/*
 #root {
   max-width: 1280px;
   margin: 0 auto;
@@ -40,3 +46,4 @@
 .read-the-docs {
   color: #888;
 }
+*/
